@@ -2,10 +2,10 @@
 // TODO: Complete the following requirements:
 
 // 1. Abstract Class Vehicle:
-//    - Properties: String brand, String model, int year
-//    - Abstract method: void start()
-//    - Abstract method: void stop()
-//    - Concrete method: void displayInfo()
+// - Properties: String brand, String model, int year
+// - Abstract method: void start()
+// - Abstract method: void stop()
+// - Concrete method: void displayInfo()
 abstract class Vehicle {
   String brand;
   String model;
@@ -31,9 +31,9 @@ abstract class Vehicle {
 }
 
 // 2. Concrete Classes:
-//    - Car extends Vehicle
-//      - Additional property: int numberOfDoors
-//      - Override start() and stop() methods
+// - Car extends Vehicle
+// - Additional property: int numberOfDoors
+// - Override start() and stop() methods
 class Car extends Vehicle {
   int numberOfDoors;
   
@@ -58,9 +58,9 @@ class Car extends Vehicle {
   }
 }
 
-//    - Motorcycle extends Vehicle
-//      - Additional property: bool hasWindshield
-//      - Override start() and stop() methods
+// - Motorcycle extends Vehicle
+// - Additional property: bool hasWindshield
+// - Override start() and stop() methods
 class Motorcycle extends Vehicle {
   bool hasWindshield;
   

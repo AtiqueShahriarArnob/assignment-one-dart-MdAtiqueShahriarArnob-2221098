@@ -1,12 +1,10 @@
-name: dart_assignment
-description: Dart Programming Assignment with Auto-grading
-version: 1.0.0
-
+name: assignment_one_dart
+description: Assignment One Dart project
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
-  test: ^1.24.0
+  # Add any dependencies here if needed
 
 dev_dependencies:
-  lints: ^3.0.0
+  test: ^1.26.0
